@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ShopSwift | Product Landing Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ShopSwift</div>
+    <nav class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#products">Categories</a>
+      <a href="#deals">Deals</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="cart">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1>Your One-Stop Shop for Everything</h1>
+      <p>Discover amazing products at unbeatable prices. Shop the latest trends in electronics, fashion, home essentials, and more.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn primary">Shop Now</a>
+        <a href="#deals" class="btn secondary">View Deals</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="products-section">
+    <div class="section-header">
+      <h2>Featured Products</h2>
+      <p>Explore our curated collection of premium products</p>
+    </div>
+
+    <div class="controls">
+      <div class="categories">
+        <button data-category="All" class="cat-btn active">All</button>
+        <button data-category="Electronics" class="cat-btn">Electronics</button>
+        <button data-category="Clothing" class="cat-btn">Clothing</button>
+        <button data-category="Home" class="cat-btn">Home</button>
+        <button data-category="Accessories" class="cat-btn">Accessories</button>
+      </div>
+      <div class="search-sort">
+        <input type="text" id="search-input" placeholder="Search products..." />
+        <select id="sort-select">
+          <option value="featured">Sort by: Featured</option>
+          <option value="low-high">Price: Low to High</option>
+          <option value="high-low">Price: High to Low</option>
+          <option value="rating">Highest Rated</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="product-grid" class="product-grid">
+      <!-- JavaScript will inject product cards here -->
+    </div>
+  </section>
+
+  <section id="deals" class="deals-section">
+    <div class="section-header">
+      <h2>Hot Deals & Offers</h2>
+      <p>Don't miss out on these amazing deals!</p>
+    </div>
+    <div class="deals-strip">
+      <div class="deal-card">
+        <div class="deal-icon">⚡</div>
+        <div class="deal-content">
+          <h3>Up to 50% off on Electronics</h3>
+          <p>Limited time offer on premium gadgets</p>
+        </div>
+      </div>
+      <div class="deal-card">
+        <div class="deal-icon">👕</div>
+        <div class="deal-content">
+          <h3>Buy 2 Get 1 Free – Clothing</h3>
+          <p>Mix and match any clothing items</p>
+        </div>
+      </div>
+      <div class="deal-card">
+        <div class="deal-icon">🏠</div>
+        <div class="deal-content">
+          <h3>Home Essentials from ₹299</h3>
+          <p>Quality home products at budget prices</p>
+        </div>
+      </div>
+      <div class="deal-card">
+        <div class="deal-icon">🎧</div>
+        <div class="deal-content">
+          <h3>Free Shipping on Orders ₹999+</h3>
+          <p>No delivery charges on qualifying orders</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials-section">
+    <div class="section-header">
+      <h2>What Our Customers Say</h2>
+      <p>Join thousands of satisfied shoppers</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+        <p>"Amazing quality products at great prices. The delivery was super fast and the customer service is excellent!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">SA</div>
+          <div class="author-info">
+            <div class="author-name">Sarah Anderson</div>
+            <div class="author-title">Verified Buyer</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+        <p>"Love the variety of products available. Found exactly what I was looking for and the website is so easy to navigate."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MJ</div>
+          <div class="author-info">
+            <div class="author-name">Mike Johnson</div>
+            <div class="author-title">Regular Customer</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+        <p>"Best online shopping experience ever! Fast shipping, secure packaging, and authentic products. Highly recommended!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">EP</div>
+          <div class="author-info">
+            <div class="author-name">Emma Parker</div>
+            <div class="author-title">Fashion Enthusiast</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>ShopSwift</h3>
+        <p>Your one-stop destination for quality products at unbeatable prices.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">📘 Facebook</a>
+          <a href="#" class="social-link">🐦 Twitter</a>
+          <a href="#" class="social-link">📷 Instagram</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="#products">Products</a>
+        <a href="#deals">Deals</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-section">
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Shipping Info</a>
+        <a href="#">Returns</a>
+        <a href="#">Size Guide</a>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Contact: support@shopswift.com | Phone: +1 (555) 123-4567</p>
+      <p>© 2025 ShopSwift. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>
